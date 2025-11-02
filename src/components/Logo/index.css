@@ -1,0 +1,286 @@
+
+.appscrip-container{    
+    display: flex;
+    flex-direction: column;
+  
+  background-image: linear-gradient(to bottom, #fff1eb, #ace0f9);
+  min-height: 100vh;
+}
+
+.logo-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}          
+
+
+.heading-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width:90%;
+
+}
+.icons-row{
+    display: flex;
+    flex-direction: row;
+    
+}
+.discription-container{
+    display: flex;
+    justify-content: center;
+}
+.discription-header{
+    font-size:30px;
+    font-family: "Roboto";
+    color: rgb(4, 0, 21);
+    font-weight: lighter;
+    
+}
+.discription-products{
+    font-size:12px;
+    font-family: "Roboto";
+    color: rgb(3, 3, 3);
+    font-weight: lighter;
+}
+
+
+.tabs-list {
+  display: flex;
+  align-items: flex-end;
+  padding-left: 0px;
+  margin-top: 32px;
+}
+
+@media screen and (min-width: 768px) {
+  .tabs-list {
+    margin-top: 48px;
+  }
+}
+.product-and-fiter-container{
+       display: flex;
+       flex-direction: row;
+       justify-content: space-between;
+       width:100%;
+       padding-left:20px;
+}
+.filters-container{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    background-color: white;
+    padding-left:20px;
+    padding-top:10px;
+     width:750px;
+}
+@media screen and (min-width:768px) {
+    .filters-container{
+         width: 1100px;
+    }
+    
+}
+.apps-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 80%;
+  padding-left: 0px;
+  
+}
+
+.checkbox{
+    height:7px;
+    width:7px;
+}
+@media screen and (min-width:768px){
+    .checkbox{
+          height:15px;
+          width:15px;
+    }
+}
+
+.label{
+    font-size:8px;
+    font-family: "Roboto";
+    font-weight: bold;
+    text-align: start;
+}
+@media screen and (min-width:768px){
+    .label{
+          font-size:16px; 
+    }
+}
+.customise-head{
+     font-size:16px;
+    font-family: "Roboto";
+    font-weight:Bold;
+   
+}
+
+.filter-checkbox{
+    height:10px;
+    width:10px;
+}
+@media screen and (min-width:768px){
+    .filter-checkbox{
+          height:16px;
+          width:16px;
+    }
+}
+.customise-head{
+     font-size:16px;
+    font-family: "Roboto";
+    font-weight:Bold;
+}
+.fiter-products{
+    font-size:15px;
+    font-family: "Roboto";
+}
+.fiter-products{
+    font-size:12px;
+}
+
+.all{
+    font-size:13px;
+    font-family: "Roboto";
+    font-weight:normal;
+}
+.contact-detatails-container{
+    margin:20px;
+    background-color: black;
+    width: 100%;
+}
+.sign-and-contact-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    color: white;
+    margin-top: 40px;
+}
+
+.sign-container{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+     
+}
+
+.input-container{
+    display: flex;
+    flex-direction: row;
+   
+    
+}
+.input-name{
+    height: 40px;
+    
+    padding-left:12px;
+    padding-right: 12px;
+    padding-bottom:6px;
+    padding-top: 6px;
+}
+@media screen and (min-width:768px) {
+    .input-name{
+        padding-left:24px;
+        padding-right: 24px;
+        padding-bottom: 12px;
+        padding-top: 12px;
+    }
+    
+}
+
+.subscribe-btn{
+    background-color: transparent;
+    border:solid #e1e8e8 2px;
+    padding-left:24px;
+    padding-right: 24px;
+    padding-bottom: 12px;
+    padding-top: 12px;
+    color: #b0b9b9;
+    margin-left:20px;
+}
+.contact-container{
+    display: flex;
+    flex-direction: column;
+     align-items: start;
+}
+
+.heading{
+    font-size:15px;
+    font-family: "Roboto";
+   
+}
+.sign-container{
+     font-size:10px;
+    font-family: "Roboto";
+}
+.image-container{
+    display: flex;
+    flex-direction: row;
+}
+.country-imge{
+    height:40px;
+    width: 40px;
+    border-radius: 22px;
+    margin-right: 12px;
+}
+.harizontal-line{
+    border: solid rgb(232, 223, 223) 1px;
+    width:80%;
+}
+.about-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    color:white;
+}
+.social-media{
+    display: flex;
+    flex-direction: row;
+}
+.payment-image{
+    height:40px;
+    width: 60px;
+    margin-right:2px;
+}
+.payment-container{
+    display: flex;
+    flex-direction: row;
+}
+.heading{
+    font-size:20px;
+    font-weight: bold;
+}
+p{
+   font-size:15px; 
+}
+.metta-acepts{
+    margin-top: 30px;
+}
+.meta-muse-container{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.quick-links-container{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.follow-container{
+     display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.social-media-icon{
+    height: 30px;
+    width: 30px;
+    margin-right: 5px;
+}
+.copy-right{
+    color: white;
+    font-size:12px;
+}
